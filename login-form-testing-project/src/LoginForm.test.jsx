@@ -50,7 +50,7 @@ describe('LoginForm — interaction tests', () => {
       .toHaveTextContent(/both fields are required/i);
     expect(mockSubmit).not.toHaveBeenCalled();
   });
-
+ 
   it('shows an error when only the email is filled in', async () => {
     const mockSubmit = jest.fn();
     const user = userEvent.setup();
